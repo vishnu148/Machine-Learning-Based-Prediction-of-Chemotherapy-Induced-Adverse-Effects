@@ -6,3 +6,4 @@ seaborn
 pytorch-tabnet
 torch
 gunicorn
+flask
